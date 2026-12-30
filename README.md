@@ -2,6 +2,12 @@
 
 Cartas digitales con QR para bares, cafés y restaurantes. Cada local tiene su propia marca (colores, tipografías, logo) y su carta se carga desde un archivo de datos, así que **sumar un local nuevo no requiere tocar código**.
 
+> Proyecto propio de Anse Studio. Los locales de las demos son inventados.
+
+| Café Almendra | Bodegón Lumbre |
+|---|---|
+| <img src="docs/cafe-almendra.png" width="260" alt="Carta de Café Almendra"> | <img src="docs/bodegon-lumbre.png" width="260" alt="Carta de Bodegón Lumbre"> |
+
 Hecho con **Next.js 15 + React 19 + TypeScript** (corre sobre Node 20 o superior) y **Zod** para validar los datos.
 
 ## Qué tiene cada carta
